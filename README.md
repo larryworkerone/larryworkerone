@@ -73,9 +73,7 @@ flowchart LR
 [![Repos per language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=larryworkerone&theme=tokyonight)](https://github.com/larryworkerone)
 [![Most commit language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=larryworkerone&theme=tokyonight)](https://github.com/larryworkerone)
 
-[![GitHub streak](https://streak-stats.demolab.com/?user=larryworkerone&theme=tokyo-night&hide_border=true)](https://github.com/larryworkerone)
-
-[![Trophies](https://github-profile-trophy.vercel.app/?username=larryworkerone&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=6)](https://github.com/larryworkerone)
+[![GitHub streak](https://streak-stats.demolab.com/?user=larryworkerone&theme=tokyonight&hide_border=true)](https://github.com/larryworkerone)
 
 [![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=larryworkerone&theme=tokyo-night&hide_border=true&area=true)](https://github.com/larryworkerone)
 
