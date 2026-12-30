@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:7C3AED&height=230&section=header&text=larry&fontSize=90&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=MJJ%20%C2%B7%20%E8%87%AA%E5%BB%BA%E5%85%A8%E5%AE%B6%E6%A1%B6&descAlignY=62&descSize=20" alt="larry" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:7C3AED&height=230&section=header&text=larry&fontSize=90&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=MJJ&descAlignY=62&descSize=20" alt="larry" />
 
 [![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=900&color=38BDF8&center=true&vCenter=true&random=false&width=780&lines=Hi%2C+I'm+larry+%F0%9F%91%8B;Self-hosting+%2F+Cloudflare+%2F+Automation;%E8%83%BD%E8%87%AA%E5%BB%BA%E5%B0%B1%E4%B8%8D%E6%B1%82%E4%BA%BA%EF%BC%8C%E7%94%A8%E4%B8%8D%E5%88%B0%E5%B0%B1%E5%88%A0;Keep+it+simple%2C+keep+it+running+%E2%9A%A1)](https://github.com/larryworkerone)
 
@@ -42,7 +42,7 @@
 
 </div>
 
-### 🗺️ 我的自建全家桶
+### 🗺️ 我的自建服务
 
 ```mermaid
 flowchart LR
@@ -61,7 +61,7 @@ flowchart LR
 | [SSHBox](https://github.com/larryworkerone/SSHBox) | Termius 风格的本地 SSH 客户端，密码 / 密钥登录，没有账号系统 | JavaScript |
 | [larry](https://github.com/larryworkerone/larry) | 开源服务器监控探针 Larry Probe | Go |
 | [oci-helper-serverless-cf](https://github.com/larryworkerone/oci-helper-serverless-cf) | oci-helper 的 Cloudflare Workers + D1 重构版，零服务器成本部署 | Cloudflare Workers / D1 |
-| [larry.nyc.mn](https://larry.nyc.mn) | 我的个人站，数字档案馆 | Astro / Cloudflare Pages |
+| [larry.nyc.mn](https://larry.nyc.mn) | larryblog | Astro / Cloudflare Pages |
 | [larry.pp.ua](https://larry.pp.ua) | 我的博客，写自建折腾记录 | Rin / Cloudflare Workers |
 
 ### 📊 GitHub stats
