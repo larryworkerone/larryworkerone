@@ -6,7 +6,6 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-larryworkerone-181717?style=for-the-badge&logo=github)](https://github.com/larryworkerone)
 [![Website](https://img.shields.io/badge/%E4%B8%AA%E4%BA%BA%E7%AB%99-larry.nyc.mn-0369A1?style=for-the-badge&logo=cloudflare)](https://larry.nyc.mn)
-[![Blog](https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-larry.pp.ua-F97316?style=for-the-badge&logo=rss)](https://larry.pp.ua)
 [![Telegram](https://img.shields.io/badge/Telegram-i__kun999-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/i_kun999)
 
 [![Followers](https://img.shields.io/github/followers/larryworkerone?style=flat-square&color=38BDF8&labelColor=0F172A)](https://github.com/larryworkerone)
@@ -25,7 +24,6 @@
 - 🌱 **当前重点**：把一堆服务收拾得少而稳，用小机器把日常需求跑明白
 - 🧭 **我的原则**：先找成熟的开源项目，不重复造轮子；用不到就删；数据自己掌握，备份能恢复才算数
 - 🌐 **个人站**：[larry.nyc.mn](https://larry.nyc.mn)
-- ✍️ **博客**：[larry.pp.ua](https://larry.pp.ua)，写自建折腾记录
 - 💬 **找我**：[Telegram @i_kun999](https://t.me/i_kun999)
 
 ### 🧰 Tech stack
@@ -47,7 +45,6 @@
 ```mermaid
 flowchart LR
     A["🌐 larry.nyc.mn<br/>个人站"] --> CF["☁️ Cloudflare<br/>Workers / Pages / D1 / R2"]
-    B["✍️ larry.pp.ua<br/>博客"] --> CF
     CF --> ARM["🖥️ ARM 小机器<br/>Docker 自建服务"]
     ARM --> MON["📊 监控 / 探针"]
     ARM --> AI["🤖 AI 模型统一接入"]
@@ -62,7 +59,6 @@ flowchart LR
 | [larry](https://github.com/larryworkerone/larry) | 开源服务器监控探针 Larry Probe | Go |
 | [oci-helper-serverless-cf](https://github.com/larryworkerone/oci-helper-serverless-cf) | oci-helper 的 Cloudflare Workers + D1 重构版，零服务器成本部署 | Cloudflare Workers / D1 |
 | [larry.nyc.mn](https://larry.nyc.mn) | larryblog | Astro / Cloudflare Pages |
-| [larry.pp.ua](https://larry.pp.ua) | 我的博客，写自建折腾记录 | Rin / Cloudflare Workers |
 
 ### 📊 GitHub stats
 
