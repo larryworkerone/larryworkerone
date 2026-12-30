@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:7C3AED&height=230&section=header&text=larry&fontSize=90&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=MJJ%20%C2%B7%20%E8%87%AA%E5%BB%BA%E5%85%A8%E5%AE%B6%E6%A1%B6%20%C2%B7%2099%E5%B9%B4%E5%9F%9F%E5%90%8D%E5%AE%88%E5%A4%9C%E4%BA%BA&descAlignY=62&descSize=20" alt="larry" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:7C3AED&height=230&section=header&text=larry&fontSize=90&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=MJJ%20%C2%B7%20%E8%87%AA%E5%BB%BA%E5%85%A8%E5%AE%B6%E6%A1%B6%20%C2%B7%20%E7%99%BD%E5%AB%96%E4%BA%8C%E7%BA%A7%E5%9F%9F%E5%90%8D&descAlignY=62&descSize=20" alt="larry" />
 
 [![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=900&color=38BDF8&center=true&vCenter=true&random=false&width=780&lines=Hi%2C+I'm+larry+%F0%9F%91%8B;Self-hosting+%2F+Cloudflare+%2F+Automation;%E8%83%BD%E8%87%AA%E5%BB%BA%E5%B0%B1%E4%B8%8D%E6%B1%82%E4%BA%BA%EF%BC%8C%E7%94%A8%E4%B8%8D%E5%88%B0%E5%B0%B1%E5%88%A0;Keep+it+simple%2C+keep+it+running+%E2%9A%A1)](https://github.com/larryworkerone)
 
@@ -12,7 +12,7 @@
 [![Followers](https://img.shields.io/github/followers/larryworkerone?style=flat-square&color=38BDF8&labelColor=0F172A)](https://github.com/larryworkerone)
 [![Stars](https://img.shields.io/github/stars/larryworkerone?style=flat-square&color=FACC15&labelColor=0F172A)](https://github.com/larryworkerone)
 [![Profile views](https://komarev.com/ghpvc/?username=larryworkerone&abbreviated=true&color=34D399&style=flat-square&label=Views)](https://github.com/larryworkerone)
-[![Domain](https://img.shields.io/badge/domain-%E5%88%B0_2124_%E5%B9%B4-A78BFA?style=flat-square&labelColor=0F172A)](https://larry.nyc.mn)
+[![Domain](https://img.shields.io/badge/domain-%E7%99%BD%E5%AB%96%E7%9A%84%E4%BA%8C%E7%BA%A7%E5%9F%9F%E5%90%8D-A78BFA?style=flat-square&labelColor=0F172A)](https://larry.nyc.mn)
 
 </div>
 
@@ -25,7 +25,7 @@
 - 🔭 **关注方向**：自建服务、Cloudflare、Linux / Docker、自动化、AI 工具接入
 - 🌱 **当前重点**：把一堆服务收拾得少而稳，用小机器把日常需求跑明白
 - 🧭 **我的原则**：先找成熟的开源项目，不重复造轮子；用不到就删；数据自己掌握，备份能恢复才算数
-- 🌐 **个人站**：[larry.nyc.mn](https://larry.nyc.mn)（域名续到了 2124 年，主打一个陪跑到底）
+- 🌐 **个人站**：[larry.nyc.mn](https://larry.nyc.mn)（公益组织免费注册的二级域名，白嫖的，不是我买的）
 - ✍️ **博客**：[larry.pp.ua](https://larry.pp.ua)，写自建折腾记录
 - 💬 **找我**：[Telegram @i_kun999](https://t.me/i_kun999)
 
@@ -99,7 +99,7 @@ flowchart LR
 
 <br>
 
-- 域名买到了 2124 年，网站可以不更新，域名不能过期
+- 个人站域名是公益组织免费给的二级域名，白嫖的，咱不装大款
 - 服务越搭越多之后，最大的进步是学会删服务
 - 备份没恢复过，就等于没备份
 - 能用成熟开源项目解决的，坚决不自己造轮子
